@@ -1,12 +1,17 @@
 #pragma once
 #include "Users.h"
+#include <string>
 
 class Client : public Users
 {
 private:
-	double Balance;
+    double Balance;
+
 public:
-	void UploadMap(){}
-	void BuyMap(){}
-	void viewOwnedMaps(){}
+    Client(string name, string password, int id, double Balance);
+
+    void UploadMap();
+    void BuyMap();
+    void viewOwnedMaps();
+    void sendMessage() override;
 };

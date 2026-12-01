@@ -9,10 +9,11 @@ private:
 	string password;
 	int id;
 public:
-	int totalUsers;
+	Users(string name, string password, int id);
+	static int totalUsers;
 	void signUp(){}
 	void logIn(){}
-	void sendMessage(){}
-	void searchUser(){}
+	virtual void sendMessage(){}//For polymorphism
+	virtual void searchUser() {}//For polymorphism
 };
 

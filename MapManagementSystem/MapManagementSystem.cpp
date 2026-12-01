@@ -1,8 +1,11 @@
 #include <iostream>
+using namespace std;
+#include "Client.h"
 
 int main()
 {
-    std::cout << "Hello World!\n";
+	Client client1("Paul", "pword123", 1, 100.00);
+	return 0;
 }
 
 
